@@ -22,6 +22,8 @@
     "build:everyhour": "npm run build --workspace=apps/everyhour",
     "start:framemate": "npm run start --workspace=apps/framemate",
     "build:framemate": "npm run build --workspace=apps/framemate",
+    "start:oliva": "npm run start --workspace=apps/oliva",
+    "build:oliva": "npm run build --workspace=apps/oliva",
     "serve": "npm run build && node scripts/serve.js"
   },
   "engines": {

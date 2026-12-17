@@ -13,6 +13,7 @@ const APPS: { id: string; name: string; description: string }[] = [
   { id: 'earshot', name: 'Earshot — Voice to Text', description: 'Support, Privacy Policy & Terms of Use' },
   { id: 'everyhour', name: 'EveryHour — Hours Tracker', description: 'Support, Privacy Policy & Terms of Use' },
   { id: 'framemate', name: 'Framemate — Photo Coach', description: 'Support, Privacy Policy & Terms of Use' },
+  { id: 'oliva', name: 'Oliva — Mediterranean Diet', description: 'Support, Privacy Policy & Terms of Use' },
   // Add more apps here as you create them
 ];
 

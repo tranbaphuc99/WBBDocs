@@ -1,0 +1,29 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default.
+ */
+
+/* Palette taken from the Oliva app: the Olive grove set, OLIVE_INK #3E4A2F. */
+:root {
+  --ifm-color-primary: #3e4a2f;
+  --ifm-color-primary-dark: #384329;
+  --ifm-color-primary-darker: #353f27;
+  --ifm-color-primary-darkest: #2b3420;
+  --ifm-color-primary-light: #445135;
+  --ifm-color-primary-lighter: #475537;
+  --ifm-color-primary-lightest: #566644;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* A lighter olive in dark mode; the ink reads as black on a dark ground. */
+[data-theme='dark'] {
+  --ifm-color-primary: #a3b98a;
+  --ifm-color-primary-dark: #94ae77;
+  --ifm-color-primary-darker: #8da86d;
+  --ifm-color-primary-darkest: #76934f;
+  --ifm-color-primary-light: #b2c49d;
+  --ifm-color-primary-lighter: #b9c9a7;
+  --ifm-color-primary-lightest: #d4dec8;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
