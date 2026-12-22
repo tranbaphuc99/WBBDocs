@@ -50,7 +50,7 @@ Available purchase options:
 
 | Plan | Price |
 |---|---|
-| Monthly subscription | $2.99/month |
+| Monthly subscription | $0.99 for the first month, then $3.99/month (the introductory price applies to eligible customers only; otherwise $3.99/month from the start) |
 | Annual subscription | $19.99/year |
 | Lifetime unlock | $59.99 one-time |
 

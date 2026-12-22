@@ -6,7 +6,7 @@ title: Terms of Use
 # Terms of Use
 
 **App:** Noise Complaint: dB Meter Log  
-**Effective date:** June 14, 2026
+**Effective date:** December 22, 2026
 
 ## 1. Acceptance of Terms
 
@@ -39,7 +39,7 @@ subject to each platform's terms and policies.
 
 | Plan | Price | Details |
 |---|---|---|
-| Monthly subscription | $2.99/month | Auto-renewing monthly plan unlocking PDF report export, ZIP evidence bundle export, and unlimited incident history |
+| Monthly subscription | $3.99/month | Auto-renewing monthly plan unlocking PDF report export, ZIP evidence bundle export, and unlimited incident history. An introductory price of $0.99 for the first month applies to customers the store finds eligible; the plan then renews at $3.99/month. Customers who are not eligible pay $3.99 from the first month |
 | Annual subscription | $19.99/year | Auto-renewing yearly plan with the same Premium features |
 | Lifetime unlock | $59.99 one-time | Non-consumable purchase permanently unlocking all Premium features |
 
